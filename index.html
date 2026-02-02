@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+  <!-- Browser tab title -->
+  <title>Data Science Roadmap & Portfolio</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ==================================================
+     HEADER
+     Purpose: Show main website title and description
+================================================== -->
+<header>
+  <h1 class="main-title">DATA SCIENCE ROADMAP & PORTFOLIO</h1>
+  <p>Track your learning progress and build a strong data science portfolio</p>
+</header>
+
+<!-- ==================================================
+     NAVIGATION
+     Purpose: Switch between major sections
+================================================== -->
+<nav>
+  <button onclick="showSection('roadmap')">Roadmap</button>
+  <button onclick="showSection('portfolio')">Portfolio</button>
+  <button onclick="showSection('notes')">Notes & Resources</button>
+</nav>
+
+<!-- ==================================================
+     ROADMAP SECTION
+================================================== -->
+<section id="roadmap" class="content">
+
+  <h2>1️⃣ DATA SCIENTIST ROADMAP</h2>
+
+  <!-- ---------- Statistics Foundation ---------- -->
+  <div class="card">
+    <h3>1. Foundation: Statistics</h3>
+    <p>Statistics is the base for understanding machine learning models</p>
+
+    <label><input type="checkbox" id="probability"> Probability</label>
+    <label><input type="checkbox" id="regression"> Regression Analysis</label>
+    <label><input type="checkbox" id="distribution"> Distribution</label>
+  </div>
+
+  <!-- ---------- Programming Languages ---------- -->
+  <div class="card">
+    <h3>2. High-Level Languages</h3>
+    <label><input type="checkbox" id="python"> Python</label>
+    <label><input type="checkbox" id="r"> R</label>
+  </div>
+
+  <!-- ---------- Databases & Cloud ---------- -->
+  <div class="card">
+    <h3>3. Databases, NoSQL & Cloud Computing</h3>
+    <p> A lot of companies save their data on cloud, so have to know about cloud computing, some of the services: dynamodb,s3 storage
+</p>
+
+    <label><input type="checkbox" id="mysql"> MySQL</label>
+    <label><input type="checkbox" id="schema"> Database Schema</label>
+    <label><input type="checkbox" id="nosql"> NoSQL</label>
+    <label><input type="checkbox" id="dynamodb"> DynamoDB</label>
+    <label><input type="checkbox" id="s3"> S3 Storage</label>
+  </div>
+
+  <!-- ---------- EDA & Visualization ---------- -->
+  <div class="card">
+    <h3>4. EDA + Data Visualization</h3>
+    <p>
+      80% of data scientists spend on cleaning data, so it helps you get used to: weird pattern. Error, and understand deeper about data
+    </p>
+    <p>
+         Learning power bi n tableau helps communicate with some of the stack-holders 
+    </p>
+    <label><input type="checkbox" id="eda"> Exploratory Data Analysis</label>
+    <label><input type="checkbox" id="cleaning"> Data Cleaning</label>
+    <label><input type="checkbox" id="patterns"> Errors & Weird Patterns</label>
+    <label><input type="checkbox" id="powerbi"> Power BI</label>
+    <label><input type="checkbox" id="tableau"> Tableau</label>
+  </div>
+
+  <!-- ---------- Machine Learning ---------- -->
+  <div class="card">
+    <h3>5. Machine Learning & Deep Learning</h3>
+    <p>Understand how models work before coding them</p>
+
+    <p><strong>
+        Starting with classical ML algorithms
+    </strong></p>
+    <label><input type="checkbox" id="supervised"> Supervised Learning</label>
+    <label><input type="checkbox" id="unsupervised"> Unsupervised Learning</label>
+    <p><strong>
+        some of the simple models
+    </strong></p>
+    <label><input type="checkbox" id="linear"> Linear Regression</label>
+    <label><input type="checkbox" id="pca"> Principal Component Analysis (PCA)</label>
+    <label><input type="checkbox" id="boosting"> Gradient Boosting</label>
+
+    <p><strong>Some of the library of machine learning so i can train model</strong></p>
+    <label><input type="checkbox" id="sklearn"> Scikit-learn</label>
+    <label><input type="checkbox" id="pytorch"> PyTorch</label>
+    <label><input type="checkbox" id="tensorflow"> TensorFlow</label>
+
+    <p><strong>Advanced Models</strong></p>
+    <label><input type="checkbox" id="nn"> Neural Networks</label>
+    <label><input type="checkbox" id="transformer"> Transformers</label>
+  </div>
+
+  <!-- ---------- Deployment ---------- -->
+  <div class="card">
+    <h3>6. Deploy Models Using Cloud Technologies</h3>
+    <p><strong>Production systems must be stable and scalable</strong></p>
+    <p>
+        Some of the big project cant use Jupyter Notebook to implement a model
+    </p>
+
+    <label><input type="checkbox" id="sagemaker"> SageMaker</label>
+    <label><input type="checkbox" id="ec2"> S3sc2 </label>
+    <label><input type="checkbox" id="lambda"> Lambda</label>
+  </div>
+
+  <!-- ---------- Projects ---------- -->
+  <div class="card">
+    <h3>7. Projects (Only 3)</h3>
+    <label><input type="checkbox" id="personal"> Personal Project</label>
+    <label><input type="checkbox" id="hackathon"> Hackathon Project</label>
+    <label><input type="checkbox" id="internship"> Internship Project</label>
+  </div>
+
+</section>
+
+<!-- ==================================================
+     PORTFOLIO SECTION
+================================================== -->
+<section id="portfolio" class="content hidden">
+
+  <h2>2️⃣ PORTFOLIO</h2>
+
+  <!-- ---------- Skills ---------- -->
+  <div class="card">
+    <h3>1. Skills to Demonstrate</h3>
+    <label><input type="checkbox" id="p_sql_r"> Python, SQL, R</label>
+    <label><input type="checkbox" id="data_clean"> Data Cleaning</label>
+    <label><input type="checkbox" id="viz"> Data Visualization</label>
+    <label><input type="checkbox" id="llm"> LLM</label>
+    <label><input type="checkbox" id="model_train"> Model Training</label>
+    <label><input type="checkbox" id="genai"> Generative AI</label>
+    <label><input type="checkbox" id="ml"> Machine Learning</label>
+  </div>
+
+  <!-- ---------- Project Count ---------- -->
+  <div class="card">
+    <h3>2. Projects</h3>
+    <label><input type="checkbox" id="project_count"> 3–4 Strong Projects</label>
+  </div>
+
+  <!-- ---------- Data Sources ---------- -->
+  <div class="card">
+    <h3>3. Data Sources</h3>
+    <p>
+        Data that can be suitable for your project
+    </p>
+    <label><input type="checkbox" id="kaggle"> Kaggle</label>
+    <label><input type="checkbox" id="huggingface"> Hugging Face</label>
+  </div>
+
+  <!-- ---------- Job Description ---------- -->
+  <div class="card">
+    <h3>4. Job Description Alignment</h3>
+    <label><input type="checkbox" id="jd">
+      Study detailed JD from big companies
+    </label>
+  </div>
+
+  <!-- ---------- Generative AI ---------- -->
+  <div class="card">
+        
+
+    <h3>5. Taking Advantage of Generative AI</h3>
+    <label><input type="checkbox" id="AI"> Personal Project</label> 
+    <p> Come up with a unique and technically impressive coding project idea that would: </p>
+    <p> - Stand out in the 2025 job market</p>
+    <p>- Be portfolio-worthy for a Data Scientist</p>
+    <p>- Reference one or more Hugging Face task categories (e.g. NLP, computer vision, speech, recommendation)</p>
+    <p>- Be feasible for a solo engineer or small team to build in 1–3 months</p>
+    <p> - Utilize real-world datasets, APIs, or open data portals</p>
+    <p>- Go beyond a basic demo to show thoughtful design, reproducibility, and scalability</p> 
+    <p> The output should include:</p>
+    <p> - A clear project name</p>
+    <p> - What it does and what real-world problem it solves</p>
+    <p> - The Hugging Face tasks it draws inspiration from</p>
+    <p> - The recommended tech stack (Python, R, SQL, cloud tools, ML libraries, etc.)</p>
+    <p> - Resume-ready impact and portfolio value</p>
+   
+   
+  </div>
+
+  <!-- ---------- Case Studies ---------- -->
+  <div class="card">
+    <h3>6. Project Templates / Case Studies</h3>
+    <label><input type="checkbox" id="kaggle_cases"> Kaggle</label>
+    <label><input type="checkbox" id="github_cases"> GitHub</label>
+    <label><input type="checkbox" id="linkedin_cases"> LinkedIn</label>
+  </div>
+
+  <!-- ---------- THING THAT I LEARNT ---------- -->
+ <div class="card">
+  <h3>Stuff That I Learned</h3>
+
+  <textarea
+    placeholder="Write anything you’ve learned here..."
+    rows="10"
+    style="width: 100%; resize: vertical; padding: 10px; font-size: 14px;"
+  ></textarea>
+</div>
+
+
+
+
+<!-- ==================================================
+     NOTES & RESOURCES
+================================================== -->
+<section id="notes" class="content hidden">
+
+  <h2>📝 Notes</h2>
+  <p>Free machine learning models: <strong>Hugging Face</strong></p>
+
+  <h2>📚 Free Sources</h2>
+  <ul>
+    <li>Introduction to Data Science with Python (Harvard)</li>
+    <li>MITx: Machine Learning with Python</li>
+    <li>IBM Data Science Professional Certificate</li>
+    <li>Snowflake</li>
+  </ul>
+
+</section>
+
+<!-- ==================================================
+     FOOTER
+================================================== -->
+<footer>
+  <p>Data Science Roadmap & Portfolio • Erric Nguyen</p>
+</footer>
+
+
+<!-- External JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
